@@ -48,7 +48,7 @@
 
 
 # LOGGING
-$LogPath = "C:\ESD\Logs\SET-WINCS-SECUREBOOT.log"
+$LogPath = "C:\Windows\Logs\SET-WINCS-SECUREBOOT.log"
 $LogDir = Split-Path $LogPath
 if (-not (Test-Path $LogDir)) {
     New-Item -ItemType Directory -Path $LogDir -Force | Out-Null
